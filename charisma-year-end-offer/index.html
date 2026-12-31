@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Charisma University Year-End Special: Master's and PhD</title>
+<meta name="description" content="Charisma University Year-End Special. Master's RM15,000 (50% off tuition). PhD RM35,000 (30% off tuition). Applications must be submitted by 15 Jan 2027.">
+<link rel="icon" href="assets/charisma-university-logo.png.svg">
+<style>
+  :root{
+    --navy:#14264a; --navy-2:#1d3566; --gold:#c9a24a; --gold-soft:#f4ead2;
+    --ink:#1b2233; --muted:#56607a; --line:#e3e6ee; --bg:#f6f7fa; --white:#fff;
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:"Open Sans","Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+  img{max-width:100%;height:auto;display:block}
+  .wrap{width:min(1080px,100% - 32px);margin-inline:auto}
+
+  /* Header */
+  header{background:var(--white);border-bottom:1px solid var(--line)}
+  .brand{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+  .brand .cu{width:64px}
+  .brand .dkt-side{display:flex;align-items:center;gap:10px;text-align:right}
+  .brand .dkt-side span{font-size:12px;color:var(--muted);line-height:1.3;max-width:150px}
+  .brand .dkt-side img{width:74px}
+
+  /* Block 1: offer */
+  .offer{background:linear-gradient(160deg,var(--navy) 0%,var(--navy-2) 100%);color:#fff;padding:36px 0 44px}
+  .kicker{display:inline-block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700;margin:0 0 10px}
+  h1{font-size:clamp(28px,5.2vw,46px);line-height:1.15;margin:0 0 10px;font-weight:800}
+  .lead{font-size:clamp(16px,2.2vw,19px);color:#d9dfec;margin:0 0 26px;max-width:640px}
+  .cards{display:grid;grid-template-columns:1fr;gap:16px}
+  .card{background:#fff;color:var(--ink);border-radius:var(--radius);padding:22px 22px 24px;border-top:5px solid var(--gold);box-shadow:0 10px 30px rgba(0,0,0,.18)}
+  .card h2{margin:0 0 6px;font-size:20px;color:var(--navy);font-weight:700}
+  .normal{margin:0;color:var(--muted);font-size:15px}
+  .normal s{text-decoration-thickness:2px}
+  .price{margin:2px 0 4px;font-size:clamp(44px,9vw,60px);font-weight:800;color:var(--navy);line-height:1.05;letter-spacing:-.01em}
+  .off{display:inline-block;background:var(--gold-soft);color:#6b4e0c;font-weight:700;font-size:15px;padding:4px 12px;border-radius:999px;margin:4px 0 0}
+  .terms{margin:22px 0 0;display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}
+  .terms p{margin:0;font-size:16px}
+  .terms .limited{font-weight:700;color:var(--gold)}
+  .terms .deadline{max-width:100%;white-space:normal;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);padding:6px 14px;border-radius:999px}
+  .terms .deadline strong{color:#fff;white-space:nowrap}
+  .cta-top{margin-top:22px}
+  .cta-top .btn{min-width:240px}
+
+  /* Buttons */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:14px 34px;border-radius:12px;font-size:18px;font-weight:800;text-decoration:none;border:0;cursor:pointer;font-family:inherit}
+  .btn-gold{background:var(--gold);color:#1a1a1a;box-shadow:0 6px 18px rgba(201,162,74,.35)}
+  .btn-gold:hover{background:#d8b25c}
+  .btn-navy{background:var(--navy);color:#fff}
+  .btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #f0c75e;outline-offset:2px}
+
+  /* Block 2: why */
+  section.why{padding:44px 0}
+  h2.sec{font-size:clamp(24px,3.6vw,32px);margin:0 0 20px;color:var(--navy);font-weight:800}
+  .points{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:14px}
+  .points li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 18px 18px 56px;position:relative}
+  .points li::before{content:"";position:absolute;left:18px;top:20px;width:24px;height:24px;border-radius:50%;background:var(--gold-soft);background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M6 12.5l4 4 8-8.5' fill='none' stroke='%238a6a1c' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/></svg>");background-size:18px;background-repeat:no-repeat;background-position:center}
+  .points strong{display:block;color:var(--navy);font-size:17px;margin-bottom:2px}
+  .points span{color:var(--muted);font-size:15px}
+
+  /* Block 3: CTA */
+  section.cta{padding:0 0 48px}
+  .cta-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px 20px;text-align:center}
+  .cta-box h2{margin:0 0 8px;color:var(--navy);font-size:clamp(22px,3.4vw,30px);font-weight:800}
+  .cta-box p{margin:0 0 20px;color:var(--muted)}
+  .cta-box .btn{width:100%;max-width:360px}
+  form{display:none;text-align:left;margin:26px auto 0;max-width:560px;border-top:1px solid var(--line);padding-top:22px}
+  form.open{display:block}
+  .field{margin-bottom:14px}
+  label{display:block;font-weight:600;font-size:14px;margin-bottom:5px}
+  label .opt{font-weight:400;color:var(--muted)}
+  input,select,textarea{width:100%;font:inherit;font-size:16px;padding:11px 12px;border:1px solid #c9cedb;border-radius:10px;background:#fff;color:var(--ink)}
+  textarea{min-height:96px;resize:vertical}
+  .form-note{font-size:13px;color:var(--muted);margin:10px 0 0}
+  form .btn{width:100%;margin-top:6px}
+  .fallback{font-size:14px;margin-top:14px}
+  .fallback a{color:var(--navy)}
+
+  footer{background:var(--white);border-top:1px solid var(--line);padding:22px 0;text-align:center;color:var(--muted);font-size:13px}
+  footer img{width:70px;margin:0 auto 8px}
+
+  @media (min-width:720px){
+    .cards{grid-template-columns:1fr 1fr;gap:22px}
+    .points{grid-template-columns:1fr 1fr}
+    .brand .cu{width:78px}
+    .brand .dkt-side img{width:92px}
+    .brand .dkt-side span{max-width:none;font-size:13px}
+    .cta-box{padding:40px 32px}
+    .offer{padding:52px 0 60px}
+  }
+
+
+  @media (max-width:719px){
+    .brand{padding:10px 0}
+    .brand .cu{width:56px}
+    .offer{padding:24px 0 28px}
+    h1{font-size:27px;margin-bottom:8px}
+    .lead{margin-bottom:16px}
+    .cards{gap:12px}
+    .card{padding:14px 18px 16px}
+    .price{font-size:42px}
+    .terms{margin-top:16px}
+    .cta-top{margin-top:16px}
+    .cta-top .btn{width:100%}
+  }
+
+  /* Language toggle */
+  body{font-family:"Open Sans","Noto Sans CJK SC","PingFang SC","Microsoft YaHei","Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  [data-lang="zh"]{display:none}
+  html[lang="zh-CN"] [data-lang="zh"]{display:revert}
+  html[lang="zh-CN"] [data-lang="en"]{display:none}
+  .langbar{background:#fff;border-bottom:1px solid var(--line)}
+  .langbar .wrap{display:flex;justify-content:flex-end;padding:8px 0}
+  .lang-toggle{display:inline-flex;border:1px solid #c9cedb;border-radius:999px;overflow:hidden}
+  .lang-toggle button{appearance:none;border:0;background:#fff;color:var(--navy);font:inherit;font-size:13px;font-weight:700;padding:5px 12px;cursor:pointer;min-height:32px}
+  .lang-toggle button[aria-pressed="true"]{background:var(--navy);color:#fff}
+  .photo-band{padding:28px 0 0}
+  .photo-band figure{margin:0}
+  .photo-band img{display:block;width:100%;height:auto;border-radius:var(--radius)}
+  .photo-band figcaption{margin-top:8px;font-size:13px;color:var(--muted)}
+
+  .brand{flex-wrap:wrap}
+  .brand .lang-toggle{margin-left:auto}
+  .brand .dkt-side{margin-left:0}
+
+  @media (max-width:719px){
+    .brand{flex-wrap:nowrap;gap:8px;padding:8px 0}
+    .brand .cu{width:46px}
+    .brand .lang-toggle{margin-left:auto;flex:0 0 auto}
+    .brand .lang-toggle button{padding:4px 9px;min-height:28px;font-size:12px}
+    .brand .dkt-side{gap:6px}
+    .brand .dkt-side span{font-size:10px;max-width:92px}
+    .brand .dkt-side img{width:52px}
+    .offer{padding:16px 0 18px}
+    .lead{margin-bottom:12px}
+    .card{padding:12px 16px 12px}
+    .price{font-size:38px}
+    .terms{margin-top:12px}
+    .cta-top{margin-top:12px}
+  }
+
+  @media (max-width:719px){
+    .brand{flex-wrap:wrap;row-gap:4px}
+    .brand .dkt-side{display:contents}
+    .brand .cu{order:1}
+    .brand .lang-toggle{order:2}
+    .brand .dkt-side img{order:3}
+    .brand .dkt-side span{order:4;flex:1 0 100%;max-width:none;text-align:right;font-size:12px;white-space:nowrap}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap brand">
+    <img class="cu" src="assets/charisma-university-logo.png.svg" alt="Charisma University logo" data-alt-en="Charisma University logo" data-alt-zh="Charisma University 标志" width="1378" height="1378">
+    <div class="lang-toggle" role="group" aria-label="Language">
+      <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-set-lang="zh" aria-pressed="false" lang="zh-CN">中文</button>
+    </div>
+    <div class="dkt-side">
+      <span><span data-lang="en">Presented by DKT Consultancy &amp; Management</span><span data-lang="zh">由 DKT Consultancy &amp; Management 呈献</span></span>
+      <img src="assets/dkt-logo.png.svg" alt="DKT Consultancy logo" data-alt-en="DKT Consultancy logo" data-alt-zh="DKT Consultancy 标志" width="1267" height="934">
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- Block 1: Offer and price -->
+  <section class="offer" id="offer" aria-labelledby="offer-title">
+    <div class="wrap">
+      <p class="kicker">Charisma University</p>
+      <h1 id="offer-title"><span data-lang="en">Year-End Special: Master&rsquo;s and PhD</span><span data-lang="zh">年终优惠：硕士与博士</span></h1>
+      <p class="lead"><span data-lang="en">Special year-end tuition for Charisma University Master&rsquo;s and PhD programmes.</span><span data-lang="zh">Charisma University 硕士与博士课程的年终特惠学费。</span></p>
+
+      <div class="cards">
+        <article class="card">
+          <h2><span data-lang="en">Master&rsquo;s</span><span data-lang="zh">硕士</span></h2>
+          <p class="normal"><span data-lang="en">Normal price</span><span data-lang="zh">原价</span> <s>RM30,000</s></p>
+          <p class="price">RM15,000</p>
+          <p class="off"><span data-lang="en">50% off tuition</span><span data-lang="zh">学费五折</span></p>
+        </article>
+        <article class="card">
+          <h2><span data-lang="en">PhD</span><span data-lang="zh">博士</span></h2>
+          <p class="normal"><span data-lang="en">Normal price</span><span data-lang="zh">原价</span> <s>RM50,000</s></p>
+          <p class="price">RM35,000</p>
+          <p class="off"><span data-lang="en">30% off tuition</span><span data-lang="zh">学费七折</span></p>
+        </article>
+      </div>
+
+      <div class="terms">
+        <p class="limited"><span data-lang="en">Limited Time and Limited Space only</span><span data-lang="zh">限时优惠，名额有限</span></p>
+        <p class="deadline"><span data-lang="en">Applications must be submitted by <strong>15 Jan 2027</strong></span><span data-lang="zh">申请截止 <strong>2027 年 1 月 15 日</strong></span></p>
+      </div>
+
+      <div class="cta-top">
+        <a class="btn btn-gold" href="mailto:charisma@dktconsult.com?subject=Charisma%20University%20Year-End%20Special%20enquiry" data-cta="offer"><span data-lang="en">Enquire Now</span><span data-lang="zh">立即咨询</span></a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <section class="photo-band" aria-label="Graduates">
+    <div class="wrap">
+      <figure>
+        <img src="assets/charisma-graduation-2020.jpg.svg" alt="Group photo from the Charisma University and Apollos University graduation ceremony" data-alt-en="Group photo from the Charisma University and Apollos University graduation ceremony" data-alt-zh="Charisma University 与 Apollos University 毕业典礼合照" width="1390" height="640">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Block 2: Why it's worth it -->
+  <section class="why" id="why" aria-labelledby="why-title">
+    <div class="wrap">
+      <h2 class="sec" id="why-title"><span data-lang="en">Why it&rsquo;s worth it</span><span data-lang="zh">为何值得选择</span></h2>
+      <ul class="points">
+        <li><strong><span data-lang="en">Flexible learning</span><span data-lang="zh">灵活学习</span></strong><span><span data-lang="en">Study in a way that can fit around work and other commitments.</span><span data-lang="zh">学习方式可以配合工作及其他事务安排。</span></span></li>
+        <li><strong><span data-lang="en">Practical, career-focused study</span><span data-lang="zh">实用、以职业为导向的学习</span></strong><span><span data-lang="en">Study with a practical focus on your career and professional growth.</span><span data-lang="zh">注重实用，着眼于您的职业与专业发展。</span></span></li>
+        <li><strong><span data-lang="en">Built around working professionals</span><span data-lang="zh">为在职人士而设</span></strong><span><span data-lang="en">Students and professionals can earn a degree regardless of where they live, how many hours they work, their family circumstances or how much time they spend on the road.</span><span data-lang="zh">学生和专业人士无论居住在哪里、工作时间多长、家庭情况如何，或在路上花费多少时间，都可以修读学位。</span></span></li>
+        <li><strong><span data-lang="en">An education worth your time and money</span><span data-lang="zh">值得投入时间与金钱的教育</span></strong><span><span data-lang="en">Charisma University&rsquo;s stated priority is providing its students an education that is worth both their time and money.</span><span data-lang="zh">Charisma University 明确表示，其首要任务是为学生提供值得他们投入时间和金钱的教育。</span></span></li>
+        <li><strong><span data-lang="en">Established in 2011</span><span data-lang="zh">成立于 2011 年</span></strong><span><span data-lang="en">Charisma University was founded in March 2011.</span><span data-lang="zh">Charisma University 于 2011 年 3 月成立。</span></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Block 3: One CTA -->
+  <section class="cta" id="enquire" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-box">
+        <h2 id="cta-title"><span data-lang="en">Interested in the Year-End Special?</span><span data-lang="zh">对年终优惠感兴趣？</span></h2>
+        <p><span data-lang="en">Send an enquiry and we will reply with the application form and programme details.</span><span data-lang="zh">发送咨询后，我们会回复申请表和课程详情。</span></p>
+        <a class="btn btn-navy" id="cta-main" href="mailto:charisma@dktconsult.com?subject=Charisma%20University%20Year-End%20Special%20enquiry" data-cta="main"><span data-lang="en">Enquire Now</span><span data-lang="zh">立即咨询</span></a>
+
+        <form id="enquiry-form" novalidate>
+          <div class="field">
+            <label for="programme"><span data-lang="en">Programme</span><span data-lang="zh">课程</span></label>
+            <select id="programme" name="programme" required>
+              <option value="" data-en="Please choose" data-zh="请选择">Please choose</option>
+              <option value="Master's" data-en="Master's (RM15,000)" data-zh="硕士（RM15,000）">Master&rsquo;s (RM15,000)</option>
+              <option value="PhD" data-en="PhD (RM35,000)" data-zh="博士（RM35,000）">PhD (RM35,000)</option>
+              <option value="Not sure yet" data-en="Not sure yet" data-zh="尚未确定">Not sure yet</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="name"><span data-lang="en">Name</span><span data-lang="zh">姓名</span></label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email"><span data-lang="en">Email</span><span data-lang="zh">电子邮箱</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="country"><span data-lang="en">Country</span><span data-lang="zh">国家</span></label>
+            <input id="country" name="country" type="text" autocomplete="country-name" required>
+          </div>
+          <div class="field">
+            <label for="phone"><span data-lang="en">Phone <span class="opt">(optional)</span></span><span data-lang="zh">电话 <span class="opt">（可选）</span></span></label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel">
+          </div>
+          <div class="field">
+            <label for="message"><span data-lang="en">Message</span><span data-lang="zh">留言</span></label>
+            <textarea id="message" name="message"></textarea>
+          </div>
+          <button class="btn btn-gold" type="submit" data-cta="form-submit"><span data-lang="en">Send Enquiry</span><span data-lang="zh">发送咨询</span></button>
+          <p class="form-note"><span data-lang="en">This opens your email app with the enquiry filled in, addressed to charisma@dktconsult.com.</span><span data-lang="zh">这将打开您的电子邮件应用，并填好咨询内容，收件人为 charisma@dktconsult.com。</span></p>
+          <p class="fallback"><span data-lang="en">Or email us directly: </span><span data-lang="zh">或直接发送邮件至：</span><a href="mailto:charisma@dktconsult.com?subject=Charisma%20University%20Year-End%20Special%20enquiry">charisma@dktconsult.com</a></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/dkt-logo.png.svg" alt="DKT Consultancy logo" data-alt-en="DKT Consultancy logo" data-alt-zh="DKT Consultancy 标志" width="1267" height="934">
+    <p><span data-lang="en">Presented by DKT Consultancy &amp; Management, Southeast Asia agent of Charisma University.</span><span data-lang="zh">由 DKT Consultancy &amp; Management 呈献。DKT Consultancy &amp; Management 是 Charisma University 的东南亚代理。</span></p>
+  </div>
+</footer>
+
+<!--
+  ANALYTICS PLACEHOLDER (not active).
+  Replace G-XXXXXXXXXX below with the GA4 Measurement ID, then remove the
+  "if" guard's placeholder check by keeping the ID different from the placeholder.
+  No analytics account has been created. While the ID is the placeholder, nothing loads.
+-->
+<script>
+(function () {
+  var GA4_MEASUREMENT_ID = "G-XXXXXXXXXX"; // PLACEHOLDER - replace before going live
+  var enabled = GA4_MEASUREMENT_ID !== "G-XXXXXXXXXX";
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ window.dataLayer.push(arguments); }
+  window.gtag = window.gtag || gtag;
+  if (enabled) {
+    var s = document.createElement("script");
+    s.async = true;
+    s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(GA4_MEASUREMENT_ID);
+    document.head.appendChild(s);
+    gtag("js", new Date());
+    gtag("config", GA4_MEASUREMENT_ID);
+  }
+  function track(name, params) {
+    // Queued in dataLayer even while the placeholder is in place, so clicks can be checked.
+    gtag("event", name, params || {});
+  }
+
+  var form = document.getElementById("enquiry-form");
+  var TO = "charisma@dktconsult.com";
+
+  document.querySelectorAll("[data-cta]").forEach(function (el) {
+    el.addEventListener("click", function () {
+      track("cta_click", { cta_name: "enquire_now", cta_location: el.getAttribute("data-cta"), page: "charisma_year_end_special" });
+    });
+  });
+
+  // The CTA opens the enquiry form. Without JavaScript the button is a plain mailto link.
+  document.querySelectorAll('a[data-cta]').forEach(function (el) {
+    el.addEventListener("click", function (e) {
+      e.preventDefault();
+      form.classList.add("open");
+      form.scrollIntoView({ behavior: "smooth", block: "start" });
+      var sel = document.getElementById("programme");
+      setTimeout(function () { sel.focus({ preventScroll: true }); }, 400);
+    });
+  });
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var v = function (id) { return document.getElementById(id).value.trim(); };
+    var missing = ["programme", "name", "email", "country"].filter(function (id) { return !v(id); });
+    if (missing.length) { document.getElementById(missing[0]).focus(); return; }
+    var prog = v("programme");
+    var zh = window.__pageLang === "zh";
+    var progLabel = prog;
+    if (zh) {
+      progLabel = prog === "Master's" ? "硕士" : prog === "PhD" ? "博士" : "尚未确定";
+    }
+    var subject = zh
+      ? (prog === "Master's" ? "硕士年终优惠咨询" : prog === "PhD" ? "博士年终优惠咨询" : "Charisma University 年终优惠咨询")
+      : (prog === "Master's" ? "Master's Year-End Special enquiry" : prog === "PhD" ? "PhD Year-End Special enquiry" : "Charisma University Year-End Special enquiry");
+    var body = zh ? [
+      "课程：" + progLabel,
+      "姓名：" + v("name"),
+      "电子邮箱：" + v("email"),
+      "国家：" + v("country"),
+      "电话：" + (v("phone") || "-"),
+      "",
+      "留言：",
+      v("message") || "-"
+    ].join("\n") : [
+      "Programme: " + prog,
+      "Name: " + v("name"),
+      "Email: " + v("email"),
+      "Country: " + v("country"),
+      "Phone: " + (v("phone") || "-"),
+      "",
+      "Message:",
+      v("message") || "-"
+    ].join("\n");
+    track("enquiry_form_submit", { programme: prog, page: "charisma_year_end_special" });
+    window.location.href = "mailto:" + TO + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+  });
+})();
+</script>
+
+<script>
+(function () {
+  var KEY = "charisma-lang";
+  var titles = {
+    en: "Charisma University Year-End Special: Master's and PhD",
+    zh: "Charisma University 年终优惠：硕士与博士"
+  };
+  var descs = {
+    en: "Charisma University Year-End Special. Master's RM15,000 (50% off tuition). PhD RM35,000 (30% off tuition). Applications must be submitted by 15 Jan 2027.",
+    zh: "Charisma University 年终优惠。硕士 RM15,000（原价 RM30,000，学费五折）。博士 RM35,000（原价 RM50,000，学费七折）。申请截止 2027 年 1 月 15 日。"
+  };
+  var subjects = {
+    en: "Charisma University Year-End Special enquiry",
+    zh: "Charisma University 年终优惠咨询"
+  };
+  function readChoice() {
+    var q = new URLSearchParams(location.search).get("lang");
+    if (q === "zh" || q === "en") return q;
+    try {
+      var saved = localStorage.getItem(KEY);
+      if (saved === "zh" || saved === "en") return saved;
+    } catch (e) {}
+    return "en";
+  }
+  function apply(lang, persist) {
+    var zh = lang === "zh";
+    document.documentElement.lang = zh ? "zh-CN" : "en";
+    document.title = titles[lang];
+    var meta = document.querySelector('meta[name="description"]');
+    if (meta) meta.setAttribute("content", descs[lang]);
+    document.querySelectorAll("[data-alt-en]").forEach(function (el) {
+      el.setAttribute("alt", zh ? el.getAttribute("data-alt-zh") : el.getAttribute("data-alt-en"));
+    });
+    document.querySelectorAll("option[data-en]").forEach(function (op) {
+      op.textContent = zh ? op.getAttribute("data-zh") : op.getAttribute("data-en");
+    });
+    document.querySelectorAll("[data-set-lang]").forEach(function (btn) {
+      btn.setAttribute("aria-pressed", btn.getAttribute("data-set-lang") === lang ? "true" : "false");
+    });
+    var group = document.querySelector(".lang-toggle");
+    if (group) group.setAttribute("aria-label", zh ? "语言" : "Language");
+    var mail = "mailto:charisma@dktconsult.com?subject=" + encodeURIComponent(subjects[lang]);
+    document.querySelectorAll('a[href^="mailto:charisma@dktconsult.com"]').forEach(function (a) {
+      a.setAttribute("href", mail);
+    });
+    window.__pageLang = lang;
+    if (persist) {
+      try { localStorage.setItem(KEY, lang); } catch (e) {}
+    }
+  }
+  apply(readChoice(), false);
+  document.querySelectorAll("[data-set-lang]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      apply(btn.getAttribute("data-set-lang"), true);
+    });
+  });
+})();
+</script>
+</body>
+</html>
